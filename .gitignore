@@ -5,9 +5,11 @@ __pycache__/
 *.png
 *.jpg
 !fig_*.png
-*.pdf
 *.ubyte
-*.svm
-*.t
-*.txt
 !requirements.txt
+!IJNAM_ConvRateMomentum.pdf
+!Reproducibility Report.pdf
+!mnist01_train.svm
+!mnist01_test.svm
+!splice.t
+!splice.txt
