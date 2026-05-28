@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+*.png
+*.jpg
+!fig_*.png
+*.pdf
+*.ubyte
+*.svm
+*.t
+*.txt
+!requirements.txt
